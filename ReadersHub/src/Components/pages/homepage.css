@@ -1,0 +1,127 @@
+.homepage-wrapper {
+  background: url('/BG.jpg') no-repeat center center/cover;
+  min-height: 90vh;
+  width: 100%;
+  color: #260a58;
+}
+
+.home-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+  height: 100%;
+}
+
+/* Hero Section */
+.hero-section {
+  min-height: 400px;
+  padding: 2rem 0;
+}
+
+.hero-text {
+  text-align: center;
+}
+
+.hero-title1 {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #260a58;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero-section p.lead {
+  font-size: 1.25rem;
+  color: #260a58 !important;
+}
+
+
+/* Add to your CSS file */
+.hero-btn {
+  background-color: #260a58 !important;
+  border-color: #260a58 !important;
+}
+
+.hero-btn:hover {
+  background-color: #3d1b7d !important;
+  border-color: #3d1b7d !important;
+}
+
+
+/* In your CSS file */
+.full-width-divider {
+  height: 4px; /* Thickness - adjust as needed */
+  background-color: #260a58; /* Your color */
+  border: none;
+  margin: 2rem 0; /* Vertical spacing */
+  
+  /* Full width trick */
+  width: 100vw; /* Viewport width */
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+
+
+
+
+/* Book Cards */
+.book-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 0 6px rgba(0,0,0,0.1);
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.book-card img {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* Carousel Controls */
+.carousel-control-prev,
+.carousel-control-next {
+  width: 5%;
+  background: rgba(0, 0, 0, 0.1);
+  opacity: 1;
+  top: 40%;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1);
+}
+
+/* Responsive Adjustments */
+@media (min-width: 768px) {
+  .hero-text {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    text-align: center;
+  }
+  
+  .hero-section img {
+    margin-top: 2rem;
+  }
+  
+  .book-card {
+    margin-bottom: 1rem;
+  }
+  
+  .hero-title1 {
+    font-size: 2.5rem;
+  }
+}

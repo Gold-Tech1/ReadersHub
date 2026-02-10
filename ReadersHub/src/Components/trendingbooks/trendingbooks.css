@@ -1,0 +1,79 @@
+.trending-books-container {
+  position: relative;
+  margin: 0 auto;
+  padding-top: 60px;
+  padding-inline: 25px;
+  overflow: hidden;
+}
+
+.marquee {
+  display: flex;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.marquee-content {
+  display: flex;
+  gap: 24px; /* spacing between items */
+  animation: scroll var(--item-speed, 20s) linear infinite;
+}
+
+.marquee-content:hover {
+  animation-play-state: paused;
+}
+
+.book-item {
+  flex: 0 0 auto;
+}
+
+.book-item img {
+  height: 150px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Endless scroll animation */
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.smart_luck {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50px; 
+  width: 300px;
+  margin: auto;
+  font-size: 2rem;
+  font-weight: bold;
+  color: white;
+  text-transform: uppercase;
+  border-radius: 15px;
+  animation: colorChange 3s infinite;
+  transition: background 0.5s ease-in-out;
+  background-size: cover;
+  background-position: center;
+  cursor: pointer;
+}
+
+/* Animated background color change */
+@keyframes colorChange {
+  0% { background-color: #ff4d4d; }
+  25% { background-color: #ffcc00; }
+  50% { background-color: #4dff4d; }
+  75% { background-color: #4da6ff; }
+  100% { background-color: #ff4d4d; }
+}
+
+/* Fire effect on hover */
+.smart_luck:hover {
+  background-color: black;
+  background-size: cover;
+  animation: none;
+}

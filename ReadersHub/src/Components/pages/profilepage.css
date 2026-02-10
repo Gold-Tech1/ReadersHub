@@ -1,0 +1,69 @@
+/* ProfilePage.css */
+.profile-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.profile-avatar {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: 3px solid #4CAF50;
+  transition: box-shadow 0.3s ease;
+  cursor: default;
+}
+
+.profile-avatar:hover {
+  box-shadow: 0 0 12px rgba(76, 175, 80, 0.7);
+}
+
+.book-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  cursor: pointer;
+  border-radius: 6px;
+  background-color: #fff;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.book-card img {
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 6px;
+  border-top-right-radius: 6px;
+}
+
+.nav-tabs .nav-link {
+  color: #495057;
+  font-weight: 500;
+  border: none;
+  padding: 10px 15px;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.nav-tabs .nav-link.active {
+  color: #4CAF50;
+  border-bottom: 3px solid #4CAF50;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .profile-avatar {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .profile-header {
+    text-align: center;
+  }
+  
+  .profile-stats {
+    justify-content: center !important;
+  }
+}

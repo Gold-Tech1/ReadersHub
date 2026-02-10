@@ -1,0 +1,300 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  flex-wrap: nowrap;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navbar.dark {
+  background-color: #2c3e50;
+  color: white;
+}
+
+/* Logo */
+.logo-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.logo-image {
+  height: 40px;
+}
+
+.logo-text {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: inherit;
+}
+
+/* Search Bar */
+.search-container {
+  flex: 0.6;
+  display: flex;
+  margin: 0 1rem;
+  max-width: 400px;
+}
+
+.search-bar {
+  width: 100%;
+  padding: 0.5rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 20px 0 0 20px;
+  font-size: 1rem;
+}
+
+.search-btn {
+  padding: 0 1rem;
+  border: 1px solid #ddd;
+  border-left: none;
+  border-radius: 0 20px 20px 0;
+  background: #f8f9fa;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: background-color 0.2s ease;
+}
+
+.search-btn:hover {
+  background-color: #e2e6ea;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: inherit;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  padding-bottom: 0.25rem;
+}
+
+.nav-link:hover {
+  color: #4CAF50;
+}
+
+.nav-link.active {
+  color: #4CAF50;
+  font-weight: 600;
+  border-bottom: 2px solid #4CAF50;
+}
+
+/* Auth Section */
+.nav-auth {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.login-btn, .signup-btn, .profile-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.login-btn {
+  background: transparent;
+  border: 1px solid #4CAF50;
+  color: #4CAF50;
+}
+
+.login-btn:hover {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.signup-btn {
+  background: #4CAF50;
+  border: 1px solid #4CAF50;
+  color: white;
+}
+
+.signup-btn:hover {
+  background-color: #45a049;
+  border-color: #45a049;
+}
+
+.profile-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem; /* Add padding */
+  white-space: nowrap; /* Prevent text wrapping */
+  min-width: max-content; /* Allow button to expand */
+}
+
+
+
+/* Add this to keep your existing styles but fix the text */
+.profile-btn-text {
+  display: inline-block;
+  margin-left: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .profile-btn-text {
+    display: none; /* Hide text on mobile if needed */
+  }
+}
+
+
+
+
+
+
+
+
+
+/* Make sure Link doesn't interfere */
+.nav-auth a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Dark mode fix */
+.navbar.dark .profile-btn {
+  color: white;
+}
+
+/* Notification Bell */
+.notification-bell {
+  cursor: pointer;
+  position: relative;
+  font-size: 1.3rem;
+  user-select: none;
+}
+
+.notification-bell::after {
+  content: '';
+  position: absolute;
+  top: -3px;
+  right: -3px;
+  width: 8px;
+  height: 8px;
+  background: red;
+  border-radius: 50%;
+}
+
+/* Theme toggle button */
+.theme-toggle {
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: inherit;
+  user-select: none;
+}
+
+/* Mobile Styles */
+.mobile-menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  user-select: none;
+  color: inherit;
+}
+
+@media (max-width: 768px) {
+  .mobile-menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background: white;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    z-index: 99;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .nav-link {
+    padding: 0.75rem 1rem;
+    width: 100%;
+    text-align: center;
+  }
+
+  .search-container {
+    order: 3;
+    flex: 1;
+    margin: 1rem 0;
+    max-width: 100%;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+    padding: 1rem;
+  }
+
+  .navbar.dark .nav-links {
+    background: #2c3e50;
+  }
+
+  .navbar.dark .nav-link:hover,
+  .navbar.dark .nav-link.active {
+    color: #7FFF00;
+  }
+
+  .navbar.dark .nav-links.show {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.7);
+  }
+}
+
+
+
+/* Mobile slide-down for UL.nav-links */
+@media (max-width: 768px) {
+  .nav-links {
+    display: block;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.4s ease, opacity 0.25s ease;
+  }
+  .nav-links.show {
+    max-height: 500px; /* large enough */
+    opacity: 1;
+  }
+}
+
+/* Desktop: always visible */
+@media (min-width: 769px) {
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    max-height: none !important;
+    opacity: 1 !important;
+    overflow: visible !important;
+  }
+  .mobile-menu-btn { display: none; }
+}

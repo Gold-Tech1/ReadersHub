@@ -1,0 +1,67 @@
+.learn-title-box {
+  background-color: #eaf4fc;
+  border: 2px solid #3498db;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.learn-title-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.learn-logo {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+.learn-title {
+  margin: 0;
+  font-size: 2rem;
+  text-align: center;
+  margin: 0;
+  color: #260a58;
+  font-weight: bold;
+ 
+
+}
+
+
+.learn-container {
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+  background-color: #fdfdfd;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+.learn-section {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  border-left: 4px solid #3498db;
+  background-color: #f0f8ff;
+  border-radius: 8px;
+}
+
+.learn-section h2 {
+  font-size: 1.5rem;
+  color: #34495e;
+  margin-bottom: 0.5rem;
+}
+
+.learn-section ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+}
+
+.learn-section li {
+  margin-bottom: 0.5rem;
+  color: #0c0c0c;
+}

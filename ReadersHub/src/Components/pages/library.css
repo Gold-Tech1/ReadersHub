@@ -1,0 +1,42 @@
+.library-wrapper {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  justify-content: center;
+  padding: 20px;
+  margin: 20px;
+  background-color: black;
+  
+}
+
+/* Laptops / smaller desktops */
+@media (max-width: 1200px) {
+  .library-wrapper {
+    grid-template-columns: repeat(4, 1fr);
+    margin-left: 20px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+  .library-wrapper {
+    grid-template-columns: repeat(3, 1fr);
+    margin-left: 10px;
+  }
+}
+
+/* Mobile Landscape */
+@media (max-width: 768px) {
+  .library-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+    margin-left: 0;
+  }
+}
+
+/* Mobile Portrait */
+@media (max-width: 480px) {
+  .library-wrapper {
+    grid-template-columns: 1fr;
+    margin-left: 0;
+  }
+}
